@@ -1,0 +1,17 @@
+[C3_비닐] 비닐
+
+넣을 것: 과자봉지, 라면봉지, 택배 비닐, 비닐봉투
+공개 데이터: 없음 (TrashNet에 비닐 분류 없음)
+직접 촬영 목표: 직접 촬영 120장 이상 ★
+
+- 사진 파일(jpg, png)만 이 폴더에 넣어 주세요.
+- 파일 이름 예: C3_과자봉지_01.jpg (같은 물건은 같은 이름 + 번호)
+- 헷갈리는 사진은 '보류' 폴더로.
+
+---- 2026-11-06 공개 데이터 추가 (Claude) ----
+taco_crop/      894장  TACO 계열 사진에서 비닐봉지(bag_)·과자봉지(snack_)만 잘라낸 것
+                       출처: TACO (CC BY 4.0) + narufish/detectron2_material_recognition_trash (GitHub)
+synthetic_bag/  200장  비닐봉지 합성 이미지 (실제 사진 아님, 보조용)
+                       출처: Abhishek28042001/Garbage-Plastic-Paper-Bag-Classification (GitHub, Kaggle 합성 데이터)
+※ 외국 제품 위주라 한국 봉지·포장지 사진 10~20장은 테스트용으로 따로 찍는 것을 권장
+※ 잘라내기 전 원본 장면 사진은 보류/C3_전체장면(물체가 작음)/ 에 보관
